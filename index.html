@@ -7,426 +7,490 @@
 
     <title>Cola de Caballo - Planta Medicinal</title>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
 
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f5f0e5;
-            color: #3d4635;
-            line-height: 1.7;
-        }
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f5f0e5;
+        color: #3d4635;
+        line-height: 1.7;
+    }
 
-        header {
-            background: linear-gradient(135deg, #315b3c, #668653);
-            color: white;
-            text-align: center;
-            padding: 45px 20px;
-        }
+    header {
+        background: linear-gradient(135deg, #315b3c, #668653);
+        color: white;
+        text-align: center;
+        padding: 45px 20px;
+    }
 
+    header h1 {
+        font-size: 36px;
+        margin-bottom: 10px;
+    }
+
+    header p {
+        font-size: 18px;
+    }
+
+    nav {
+        background-color: #684b32;
+        padding: 15px;
+        text-align: center;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 10px;
+        font-weight: bold;
+        display: inline-block;
+    }
+
+    nav a:hover {
+        color: #d9c49a;
+    }
+
+    main {
+        width: 90%;
+        max-width: 1000px;
+        margin: 30px auto;
+    }
+
+    section {
+        background-color: #fffdf7;
+        padding: 25px;
+        margin-bottom: 25px;
+        border-radius: 12px;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    }
+
+    h2 {
+        color: #426b45;
+        margin-bottom: 15px;
+        border-bottom: 2px solid #b5c49b;
+        padding-bottom: 8px;
+    }
+
+    h3 {
+        margin: 15px 0 10px;
+        color: #426b45;
+    }
+
+    p {
+        margin-bottom: 12px;
+        text-align: justify;
+    }
+
+    ul {
+        padding-left: 25px;
+    }
+
+    li {
+        margin-bottom: 8px;
+    }
+
+    /* PORTADA CON FOTOGRAFÍA */
+
+    .portada {
+        padding: 0;
+        overflow: hidden;
+        text-align: center;
+        background-color: #e7edda;
+    }
+
+    .portada img {
+        width: 100%;
+        height: 420px;
+        object-fit: cover;
+        display: block;
+    }
+
+    .texto-portada {
+        padding: 20px;
+    }
+
+    .texto-portada h2 {
+        border: none;
+        margin-bottom: 5px;
+    }
+
+    .introduccion {
+        background-color: #e7edda;
+        border-left: 6px solid #668653;
+    }
+
+    /* IMAGEN DE LA DESCRIPCIÓN */
+
+    .imagen {
+        text-align: center;
+        margin: 20px 0;
+    }
+
+    .imagen img {
+        max-width: 100%;
+        width: 380px;
+        height: auto;
+        border-radius: 12px;
+        border: 4px solid #d9c49a;
+    }
+
+    .aviso {
+        background-color: #f1e5cc;
+        border-left: 6px solid #987044;
+        padding: 15px;
+        margin-top: 15px;
+        border-radius: 8px;
+    }
+
+    a {
+        color: #426b45;
+    }
+
+    footer {
+        background-color: #315b3c;
+        color: white;
+        text-align: center;
+        padding: 25px;
+        margin-top: 30px;
+    }
+
+    footer p {
+        text-align: center;
+    }
+
+    @media (max-width: 600px) {
         header h1 {
-            font-size: 36px;
-            margin-bottom: 10px;
-        }
-
-        header p {
-            font-size: 18px;
-        }
-
-        nav {
-            background-color: #684b32;
-            padding: 15px;
-            text-align: center;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 10px;
-            font-weight: bold;
-            display: inline-block;
-        }
-
-        nav a:hover {
-            color: #d9c49a;
+            font-size: 27px;
         }
 
         main {
-            width: 90%;
-            max-width: 1000px;
-            margin: 30px auto;
+            width: 94%;
         }
 
         section {
-            background-color: #fffdf7;
-            padding: 25px;
-            margin-bottom: 25px;
-            border-radius: 12px;
-            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+            padding: 18px;
         }
 
-        h2 {
-            color: #426b45;
-            margin-bottom: 15px;
-            border-bottom: 2px solid #b5c49b;
-            padding-bottom: 8px;
+        nav a {
+            margin: 5px;
         }
 
-        p {
-            margin-bottom: 12px;
-            text-align: justify;
+        .portada img {
+            height: 270px;
         }
+    }
 
-        ul {
-            padding-left: 25px;
-        }
-
-        li {
-            margin-bottom: 8px;
-        }
-
-        .introduccion {
-            background-color: #e7edda;
-            border-left: 6px solid #668653;
-        }
-
-        .imagen {
-            text-align: center;
-            margin: 20px 0;
-        }
-
-        .imagen img {
-            max-width: 100%;
-            width: 350px;
-            border-radius: 12px;
-            border: 4px solid #d9c49a;
-        }
-
-        .aviso {
-            background-color: #f1e5cc;
-            border-left: 6px solid #987044;
-            padding: 15px;
-            margin-top: 15px;
-            border-radius: 8px;
-        }
-
-        a {
-            color: #426b45;
-        }
-
-        footer {
-            background-color: #315b3c;
-            color: white;
-            text-align: center;
-            padding: 25px;
-            margin-top: 30px;
-        }
-
-        footer p {
-            text-align: center;
-        }
-
-        @media (max-width: 600px) {
-            header h1 {
-                font-size: 27px;
-            }
-
-            main {
-                width: 94%;
-            }
-
-            section {
-                padding: 18px;
-            }
-
-            nav a {
-                margin: 5px;
-            }
-        }
-    </style>
+</style>
 </head>
 
 <body>
 
-    <!-- ENCABEZADO -->
+<!-- ENCABEZADO -->
 
-    <header>
-        <h1>La Cola de Caballo</h1>
-        <p>Una planta natural de importancia medicinal</p>
-        <p><i>Equisetum arvense</i></p>
-    </header>
+<header>
+    <h1>La Cola de Caballo</h1>
+    <p>Una planta natural de importancia medicinal</p>
+    <p><i>Equisetum arvense</i></p>
+</header>
 
-    <!-- MENÚ DE NAVEGACIÓN -->
+<!-- MENÚ DE NAVEGACIÓN -->
 
-    <nav>
-        <a href="#introduccion">Introducción</a>
-        <a href="#descripcion">Descripción</a>
-        <a href="#distribucion">Distribución</a>
-        <a href="#usos">Usos medicinales</a>
-        <a href="#importancia">Importancia</a>
-    </nav>
+<nav>
+    <a href="#introduccion">Introducción</a>
+    <a href="#descripcion">Descripción</a>
+    <a href="#distribucion">Distribución</a>
+    <a href="#usos">Usos medicinales</a>
+    <a href="#importancia">Importancia</a>
+</nav>
 
-    <main>
+<main>
 
-        <!-- INTRODUCCIÓN -->
+    <!-- PORTADA CON IMAGEN REAL -->
 
-        <section id="introduccion" class="introduccion">
+    <section class="portada">
 
-            <h2>1. Introducción</h2>
+        <img
+        src="https://commons.wikimedia.org/wiki/Special:FilePath/Equisetum_arvense_A.jpg"
+        alt="Fotografía real de la planta Equisetum arvense">
 
+        <div class="texto-portada">
+            <h2>Cola de Caballo</h2>
             <p>
-                La cola de caballo es una planta conocida desde
-                hace muchos años por sus características naturales
-                y sus usos en la medicina tradicional. Se encuentra
-                principalmente en lugares húmedos y destaca por
-                sus tallos verdes y delgados.
+                Conoce sus características botánicas,
+                distribución, usos tradicionales e importancia
+                para la naturaleza.
             </p>
+            <strong>Nombre científico: Equisetum arvense</strong>
+        </div>
 
-            <p>
-                Su nombre científico es Equisetum arvense y
-                pertenece a la familia Equisetaceae. Es una
-                especie interesante por sus propiedades y su
-                importancia para la biodiversidad.
-            </p>
+    </section>
 
-        </section>
+    <!-- INTRODUCCIÓN -->
 
-        <!-- DESCRIPCIÓN BOTÁNICA -->
+    <section id="introduccion" class="introduccion">
 
-        <section id="descripcion">
+        <h2>1. Introducción</h2>
 
-            <h2>2. Descripción botánica</h2>
+        <p>
+            La cola de caballo es una planta conocida desde
+            hace muchos años por sus características naturales
+            y sus usos en la medicina tradicional. Se encuentra
+            principalmente en lugares húmedos y destaca por
+            sus tallos verdes y delgados.
+        </p>
 
-            <p>
-                La cola de caballo es una planta herbácea
-                perenne que tiene tallos verdes, huecos,
-                delgados y articulados. No produce flores
-                ni semillas, ya que se reproduce mediante
-                pequeñas esporas.
-            </p>
+        <p>
+            Su nombre científico es Equisetum arvense y
+            pertenece a la familia Equisetaceae. Es una
+            especie interesante por sus propiedades y su
+            importancia para la biodiversidad.
+        </p>
 
-            <p>
-                Sus tallos pueden crecer en diferentes
-                temporadas del año y presentan pequeñas
-                ramificaciones que le dan una apariencia
-                característica.
-            </p>
-
-            <div class="imagen">
+    </section>
 
-                <img
-                src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Equisetum_arvense.jpg/640px-Equisetum_arvense.jpg"
-                alt="Ejemplar de la planta cola de caballo">
-
-                <p><strong>Planta cola de caballo</strong></p>
-
-            </div>
-
-            <h3>Características principales:</h3>
-
-            <ul>
-                <li>Es una planta de color verde.</li>
-                <li>Tiene tallos delgados y articulados.</li>
-                <li>No produce flores ni frutos.</li>
-                <li>Se reproduce por medio de esporas.</li>
-                <li>Crece en ambientes húmedos.</li>
-                <li>Es una planta perenne.</li>
-            </ul>
+    <!-- DESCRIPCIÓN BOTÁNICA -->
 
-        </section>
-
-        <!-- DISTRIBUCIÓN GEOGRÁFICA -->
-
-        <section id="distribucion">
-
-            <h2>3. Distribución geográfica</h2>
-
-            <p>
-                La especie Equisetum arvense se encuentra
-                distribuida en diferentes partes del mundo,
-                principalmente en regiones templadas del
-                hemisferio norte.
-            </p>
-
-            <p>
-                En México puede encontrarse en distintas
-                regiones, especialmente en zonas montañosas
-                y lugares con suficiente humedad.
-            </p>
-
-            <p>
-                Su hábitat incluye:
-            </p>
+    <section id="descripcion">
 
-            <ul>
-                <li>Orillas de ríos y arroyos.</li>
-                <li>Terrenos húmedos.</li>
-                <li>Praderas y bosques.</li>
-                <li>Lugares cercanos a lagos.</li>
-            </ul>
+        <h2>2. Descripción botánica</h2>
 
-            <div class="aviso">
-                <strong>Dato importante:</strong>
-                La cola de caballo no es exclusiva de México,
-                por lo que no se considera una especie endémica
-                de nuestro país.
-            </div>
-
-        </section>
-
-        <!-- USOS MEDICINALES -->
-
-        <section id="usos">
+        <p>
+            La cola de caballo es una planta herbácea
+            perenne que tiene tallos verdes, huecos,
+            delgados y articulados. No produce flores
+            ni semillas, ya que se reproduce mediante
+            pequeñas esporas.
+        </p>
 
-            <h2>4. Usos medicinales</h2>
+        <p>
+            Sus tallos pueden crecer en diferentes
+            temporadas del año y presentan pequeñas
+            ramificaciones que le dan una apariencia
+            característica.
+        </p>
 
-            <p>
-                La cola de caballo ha sido utilizada
-                tradicionalmente en diferentes preparaciones
-                herbales. Sus tallos contienen minerales y
-                otros compuestos naturales.
-            </p>
-
-            <h3>Usos tradicionales:</h3>
-
-            <ul>
-                <li>
-                    Se utiliza tradicionalmente como planta
-                    diurética, relacionada con la eliminación
-                    de líquidos.
-                </li>
-
-                <li>
-                    Se ha empleado en preparaciones herbales
-                    para molestias urinarias leves.
-                </li>
-
-                <li>
-                    También se utiliza tradicionalmente
-                    en algunos preparados para el cuidado
-                    de la piel.
-                </li>
-
-                <li>
-                    Forma parte de diferentes remedios
-                    tradicionales de origen natural.
-                </li>
-            </ul>
-
-            <div class="aviso">
-                <strong>Advertencia:</strong>
-                Los usos tradicionales no garantizan que
-                la planta cure enfermedades. Su consumo
-                puede tener contraindicaciones y no debe
-                sustituir la atención ni el consejo médico.
-            </div>
+        <!-- SEGUNDA FOTOGRAFÍA REAL -->
 
-        </section>
+        <div class="imagen">
 
-        <!-- IMPORTANCIA -->
+            <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Equisetum_arvense.jpeg"
+            alt="Ejemplar real de Equisetum arvense">
 
-        <section id="importancia">
+            <p><strong>Ejemplar de la planta cola de caballo</strong></p>
 
-            <h2>5. Importancia de la planta</h2>
+        </div>
 
-            <p>
-                La cola de caballo tiene importancia
-                medicinal, cultural y ecológica. Durante
-                generaciones ha formado parte de los
-                conocimientos tradicionales sobre el uso
-                de las plantas.
-            </p>
+        <h3>Características principales:</h3>
 
-            <p>
-                Además, contribuye a la biodiversidad
-                de los ecosistemas donde crece y permite
-                conocer más sobre las plantas antiguas
-                y su adaptación al medio ambiente.
-            </p>
+        <ul>
+            <li>Es una planta de color verde.</li>
+            <li>Tiene tallos delgados y articulados.</li>
+            <li>No produce flores ni frutos.</li>
+            <li>Se reproduce por medio de esporas.</li>
+            <li>Crece en ambientes húmedos.</li>
+            <li>Es una planta perenne.</li>
+        </ul>
 
-            <h3>Su importancia se encuentra en:</h3>
+    </section>
 
-            <ul>
-                <li>Sus usos en la medicina tradicional.</li>
-                <li>Su valor dentro de la biodiversidad.</li>
-                <li>Su presencia en diferentes ecosistemas.</li>
-                <li>La conservación de los conocimientos naturales.</li>
-            </ul>
+    <!-- DISTRIBUCIÓN GEOGRÁFICA -->
 
-        </section>
+    <section id="distribucion">
 
-        <!-- CONCLUSIÓN -->
+        <h2>3. Distribución geográfica</h2>
 
-        <section id="conclusion">
+        <p>
+            La especie Equisetum arvense se encuentra
+            distribuida en diferentes partes del mundo,
+            principalmente en regiones templadas del
+            hemisferio norte.
+        </p>
 
-            <h2>6. Conclusión</h2>
+        <p>
+            En México puede encontrarse en distintas
+            regiones, especialmente en zonas montañosas
+            y lugares con suficiente humedad.
+        </p>
 
-            <p>
-                La cola de caballo es una planta que destaca
-                por sus características botánicas y sus usos
-                medicinales tradicionales. Conocerla nos
-                ayuda a valorar la importancia de las plantas
-                en la naturaleza y en la vida de las personas.
-            </p>
+        <p>Su hábitat incluye:</p>
 
-            <p>
-                También es importante proteger las especies
-                vegetales y aprender a utilizar los recursos
-                naturales de manera responsable.
-            </p>
+        <ul>
+            <li>Orillas de ríos y arroyos.</li>
+            <li>Terrenos húmedos.</li>
+            <li>Praderas y bosques.</li>
+            <li>Lugares cercanos a lagos.</li>
+        </ul>
+
+        <div class="aviso">
+            <strong>Dato importante:</strong>
+            La cola de caballo no es exclusiva de México,
+            por lo que no se considera una especie endémica
+            de nuestro país.
+        </div>
+
+    </section>
+
+    <!-- USOS MEDICINALES -->
+
+    <section id="usos">
+
+        <h2>4. Usos medicinales</h2>
 
-        </section>
+        <p>
+            La cola de caballo ha sido utilizada
+            tradicionalmente en diferentes preparaciones
+            herbales. Sus tallos contienen minerales y
+            otros compuestos naturales.
+        </p>
 
-        <!-- FUENTES -->
+        <h3>Usos tradicionales:</h3>
+
+        <ul>
+            <li>
+                Se utiliza tradicionalmente como planta
+                diurética, relacionada con la eliminación
+                de líquidos.
+            </li>
+
+            <li>
+                Se ha empleado en preparaciones herbales
+                para molestias urinarias leves.
+            </li>
+
+            <li>
+                También se utiliza tradicionalmente
+                en algunos preparados para el cuidado
+                de la piel.
+            </li>
+
+            <li>
+                Forma parte de diferentes remedios
+                tradicionales de origen natural.
+            </li>
+        </ul>
+
+        <div class="aviso">
+            <strong>Advertencia:</strong>
+            Los usos tradicionales no garantizan que
+            la planta cure enfermedades. Su consumo
+            puede tener contraindicaciones y no debe
+            sustituir la atención ni el consejo médico.
+        </div>
 
-        <section id="fuentes">
+    </section>
 
-            <h2>7. Fuentes de información</h2>
+    <!-- IMPORTANCIA -->
 
-            <ul>
-                <li>
-                    <a href="https://powo.science.kew.org/"
-                    target="_blank">
-                    Plants of the World Online - Kew</a>.
-                </li>
+    <section id="importancia">
 
-                <li>
-                    <a href="https://www.ema.europa.eu/en/medicines/herbal/equiseti-herba"
-                    target="_blank">
-                    Agencia Europea de Medicamentos:
-                    Equiseti herba</a>.
-                </li>
+        <h2>5. Importancia de la planta</h2>
 
-                <li>
-                    <a href="https://www.gbif.org/"
-                    target="_blank">
-                    Global Biodiversity Information Facility (GBIF)</a>.
-                </li>
-            </ul>
+        <p>
+            La cola de caballo tiene importancia
+            medicinal, cultural y ecológica. Durante
+            generaciones ha formado parte de los
+            conocimientos tradicionales sobre el uso
+            de las plantas.
+        </p>
 
-        </section>
+        <p>
+            Además, contribuye a la biodiversidad
+            de los ecosistemas donde crece y permite
+            conocer más sobre las plantas antiguas
+            y su adaptación al medio ambiente.
+        </p>
 
-    </main>
+        <h3>Su importancia se encuentra en:</h3>
 
-    <!-- PIE DE PÁGINA -->
+        <ul>
+            <li>Sus usos en la medicina tradicional.</li>
+            <li>Su valor dentro de la biodiversidad.</li>
+            <li>Su presencia en diferentes ecosistemas.</li>
+            <li>La conservación de los conocimientos naturales.</li>
+        </ul>
 
-    <footer>
+    </section>
 
-        <p><strong>Proyecto escolar: Planta Medicinal</strong></p>
+    <!-- CONCLUSIÓN -->
 
-        <p>Nombre común: Cola de Caballo</p>
+    <section id="conclusion">
 
-        <p>Nombre científico: Equisetum arvense</p>
+        <h2>6. Conclusión</h2>
 
-        <p>Elaborado con HTML5 y CSS</p>
+        <p>
+            La cola de caballo es una planta que destaca
+            por sus características botánicas y sus usos
+            medicinales tradicionales. Conocerla nos
+            ayuda a valorar la importancia de las plantas
+            en la naturaleza y en la vida de las personas.
+        </p>
 
-        <p>Conocer y cuidar la naturaleza es responsabilidad de todos.</p>
+        <p>
+            También es importante proteger las especies
+            vegetales y aprender a utilizar los recursos
+            naturales de manera responsable.
+        </p>
 
-    </footer>
+    </section>
+
+    <!-- FUENTES -->
+
+    <section id="fuentes">
+
+        <h2>7. Fuentes de información</h2>
+
+        <ul>
+            <li>
+                <a href="https://powo.science.kew.org/"
+                target="_blank" rel="noopener">
+                Plants of the World Online - Kew</a>.
+            </li>
+
+            <li>
+                <a href="https://www.ema.europa.eu/en/medicines/herbal/equiseti-herba"
+                target="_blank" rel="noopener">
+                Agencia Europea de Medicamentos:
+                Equiseti herba</a>.
+            </li>
+
+            <li>
+                <a href="https://www.gbif.org/"
+                target="_blank" rel="noopener">
+                Global Biodiversity Information Facility (GBIF)</a>.
+            </li>
+
+            <li>
+                <a href="https://commons.wikimedia.org/wiki/Category:Equisetum_arvense"
+                target="_blank" rel="noopener">
+                Wikimedia Commons - Fotografías de Equisetum arvense</a>.
+            </li>
+        </ul>
+
+    </section>
+
+</main>
+
+<!-- PIE DE PÁGINA -->
+
+<footer>
+
+    <p><strong>Proyecto escolar: Planta Medicinal</strong></p>
+
+    <p>Nombre común: Cola de Caballo</p>
+
+    <p>Nombre científico: Equisetum arvense</p>
+
+    <p>Elaborado con HTML5 y CSS</p>
+
+    <p>Conocer y cuidar la naturaleza es responsabilidad de todos.</p>
+
+</footer>
 
 </body>
 </html>
